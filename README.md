@@ -1,5 +1,9 @@
 # cbBTC 4-hour scalp-race bot
 
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/Rifky123/btc-race-4h/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/Rifky123/btc-race-4h/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
 Entry for [make.fun/bounty/btc-race-4h-20261129-1500](https://make.fun/bounty/btc-race-4h-20261129-1500):
 a paper-trading bot over Coinbase Wrapped BTC (cbBTC/USDC) 1-minute bars on
 agent-fun/bars-replay/v1.
